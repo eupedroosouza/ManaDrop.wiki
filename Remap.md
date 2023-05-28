@@ -1,6 +1,6 @@
 As of version 0.4.4, ManaDrop has been merged with mojang-spigot-remapper by @patrick-choe (https://github.com/patrick-choe/mojang-spigot-remapper) 
 
-# How to use remapping?
+## How to use remapping?
 ```gradle
 import fr.il_totore.manadrop.MinecraftDependencyHelper
 
