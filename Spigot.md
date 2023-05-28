@@ -183,15 +183,16 @@ buildTools {
 ## Attributes
 Here is a list of `buildTools` task attributes
 
-| Name | Description | Type | Default Value | Required |
-| ---- | ----------- | ---- | ------------- | -------- |
-| buildToolsUrl | The used BuildTools jar URL | String | [Spigot's Jenkins, latest release](https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar) | false |
-| mavenPath | The `mvn` executable path | String | The `mvn` executable found in `%MAVEN_HOME%/bin` | false |
-| maxRamAllowed | Max memory allowed to BuildTools in MB. Equals to `-Xmx` argument | int | 1024 | false
-| refreshBuildTools | Force ManaDrop to redownload BuildTools | boolean | true | false |
-| refreshVersions | Force ManaDrop to rebuild each versions | boolean | false | false |
-| showBuildToolsLogs | Show BuildTools build logs. Note BuildTools's Maven logs will be shown even if `showMavenInstallCheckLogs` is false | boolean | true | false |
-| showMavenInstallCheckLogs | Show Maven logs when checking for installed versions | boolean | false | false |
-| stopOnError | Stop task on error if false, ManaDrop will skip failed build and try to build others | boolean | true | false |
-| versions (allVersions to get) | Add Spigot versions | String list (varargs) | No version | false |
-| workDir | Set working directory | Directory as `java.io.File` | Absent | true |
+| Name                          | Description                                                                                                         | Type | Default Value                                                                                                                          | Required |
+|-------------------------------|---------------------------------------------------------------------------------------------------------------------| ---- |----------------------------------------------------------------------------------------------------------------------------------------| -------- |
+| buildToolsUrl                 | The used BuildTools jar URL                                                                                         | String | [Spigot's Jenkins, latest release](https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar) | false |
+| mavenPath                     | The `mvn` executable path                                                                                           | String | The `mvn` executable found in `%MAVEN_HOME%/bin`                                                                                       | false |
+| maxRamAllowed                 | Max memory allowed to BuildTools in MB. Equals to `-Xmx` argument                                                   | int | 1024                                                                                                                                   | false
+| refreshBuildTools             | Force ManaDrop to redownload BuildTools                                                                             | boolean | true                                                                                                                                   | false |
+| refreshVersions               | Force ManaDrop to rebuild each versions                                                                             | boolean | false                                                                                                                                  | false |
+| showBuildToolsLogs            | Show BuildTools build logs. Note BuildTools's Maven logs will be shown even if `showMavenInstallCheckLogs` is false | boolean | true                                                                                                                                   | false |
+| showMavenInstallCheckLogs     | Show Maven logs when checking for installed versions                                                                | boolean | false                                                                                                                                  | false |
+| stopOnError                   | Stop task on error if false, ManaDrop will skip failed build and try to build others                                | boolean | true                                                                                                                                   | false |
+| versions (allVersions to get) | Add Spigot versions                                                                                                 | String list (varargs) | No version                                                                                                                             | false |
+| workDir                       | Set working directory                                                                                               | Directory as `java.io.File` | Absent                                                                                                                                 | true |
+| arguments | Add argumets                                                                                                        | String list (varargs) | No arguments                                                                                                                           | false |
